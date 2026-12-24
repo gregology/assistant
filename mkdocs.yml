@@ -36,6 +36,10 @@ theme:
   icon:
     repo: fontawesome/brands/github
 
+extra_javascript:
+  - path: javascripts/stat.js
+    type: module
+
 markdown_extensions:
   - admonition
   - pymdownx.details
